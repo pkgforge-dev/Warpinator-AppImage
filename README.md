@@ -2,7 +2,7 @@
 
 # Warpinator-AppImage 🐧
 
-[![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/Warpinator-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/Warpinator/releases/latest)
+[![GitHub Downloads](https://img.shields.io/github/downloads/pkgforge-dev/Warpinator-AppImage/total?logo=github&label=GitHub%20Downloads)](https://github.com/pkgforge-dev/Warpinator-AppImage/releases/latest)
 [![CI Build Status](https://github.com/pkgforge-dev/Warpinator-AppImage/actions/workflows/appimage.yml/badge.svg)](https://github.com/pkgforge-dev/Warpinator-AppImage/releases/latest)
 [![Latest Stable Release](https://img.shields.io/github/v/release/pkgforge-dev/Warpinator-AppImage)](https://github.com/pkgforge-dev/Warpinator-AppImage/releases/latest)
 
